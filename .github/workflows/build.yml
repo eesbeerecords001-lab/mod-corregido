@@ -14,9 +14,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
       - name: Descomprimir proyecto
-        run: unzip -q NuevaSinaloa_mod_proyecto.zip
+        run: |
+          ls -la
+          unzip -q ./*.zip
 
       - name: Compilar
         working-directory: nueva_sinaloa_mod
